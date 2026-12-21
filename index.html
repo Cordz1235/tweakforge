@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TweakForge — Forge your gaming edge</title><link rel="icon" href="icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;1,700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#06090d;--panel:#0d131b;--line:#1e2b3b;--ink:#eaf0f6;--mut:#8b9bb0;--acc:#10b981}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.w{max-width:1140px;margin:auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:20px;padding-bottom:20px}
+.logo{display:flex;gap:10px;align-items:center;font:700 22px 'Barlow Condensed',sans-serif;letter-spacing:.08em}.logo img{width:30px}
+nav .links{display:flex;gap:28px;color:var(--mut)}
+.btn{display:inline-block;background:var(--acc);color:#04130d;font-weight:600;padding:13px 24px;border-radius:6px}.btn:hover{filter:brightness(1.12)}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif;line-height:1;text-transform:uppercase}
+h1{font-size:clamp(52px,7vw,96px)}h2{font-size:clamp(38px,5vw,60px);margin-bottom:20px}h3{font-size:28px;margin-bottom:8px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding-top:56px;padding-bottom:80px}
+.hero img{width:100%;border:1px solid var(--line);border-radius:10px}
+p{color:var(--mut)}.hero p{margin:22px 0 30px;font-size:20px}small{display:block;color:var(--mut);margin-top:14px}
+.strip{border-block:1px solid var(--line);padding:16px;display:flex;flex-wrap:wrap;justify-content:center;gap:40px;font:700 20px 'Barlow Condensed',sans-serif;color:var(--mut)}
+section{padding-top:88px;padding-bottom:8px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:40px}.steps div{border-top:2px solid var(--acc);padding-top:18px}
+.get{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:40px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:24px}
+details{border-bottom:1px solid var(--line);padding:18px 0}summary{cursor:pointer;font-weight:600}details p{margin-top:10px}
+footer{margin-top:88px;border-top:1px solid var(--line);padding:24px;text-align:center;color:var(--mut)}
+@media(max-width:760px){.hero,.steps{grid-template-columns:1fr}nav .links{display:none}}
+</style></head><body>
+<nav class="w"><a class="logo" href="#"><img src="icon.png" alt="">TWEAKFORGE</a>
+<div class="links"><a href="#download">Download</a><a href="#experience">How it works</a><a href="#questions">FAQs</a></div>
+<a class="btn" href="#download">Get TweakForge</a></nav>
+<header class="w hero"><div><h1>Make your next move your own.</h1>
+<p>Less time waiting. More time playing. Meet TweakForge, your next Windows desktop experience.</p>
+<a class="btn dl">Download for Windows</a> <a href="#experience" style="margin-left:18px">Explore TweakForge</a>
+<small>Version 2.4.0, Windows .exe installer, 88 MB</small></div>
+<img src="hero.jpg" alt="TweakForge artwork"></header>
+<div class="strip"><span>GAME-READY MINDSET</span><span>PC FIRST</span><span>LESS FRICTION</span><span>MORE POSSIBILITY</span></div>
+<section class="w" id="experience"><h2>Built for players. Ready for what’s next.</h2><p>Your next desktop experience. One straightforward download.</p>
+<div class="steps"><div><h3>Download</h3><p>Get the Windows installer directly from this website.</p></div>
+<div><h3>Make yourself at home</h3><p>Open the installer and follow the steps to add the app to your desktop.</p></div>
+<div><h3>Take it from here</h3><p>Launch the app, pick your tweaks and export them as a PowerShell script.</p></div></div></section>
+<section class="w" id="download"><h2>Meet your next advantage.</h2>
+<div class="get"><div><h3>For Windows</h3><p>.exe installer for 64-bit Windows 10 and 11</p></div><a class="btn dl">Download for Windows</a></div></section>
+<section class="w" id="questions"><h2>Clear answers. No guesswork.</h2>
+<details><summary>How do I download the app?</summary><p>Select any “Download for Windows” button on this page.</p></details>
+<details><summary>Which operating systems are supported?</summary><p>64-bit Windows 10 and Windows 11.</p></details>
+<details><summary>What happens after I download it?</summary><p>Open the file and follow the installer. The installer isn’t code-signed, so Windows SmartScreen may warn you about an unknown publisher.</p></details>
+<details><summary>Is TweakForge free?</summary><p>40 tweaks are free and 48 are premium (58 kr). Create a restore point before running any script.</p></details></section>
+<footer>© 2026 TweakForge. Your desktop. Your next chapter.</footer>
+<script>
+const DOWNLOAD_URL="TweakForge-Setup-v2_4_0.exe"; // change if you host the installer elsewhere
+// On GitHub Pages, fetch the installer from this repository's latest release
+let url=DOWNLOAD_URL;
+if(location.hostname.endsWith('.github.io')){
+  const user=location.hostname.split('.')[0],repo=location.pathname.split('/')[1]||location.hostname;
+  url=`https://github.com/${user}/${repo}/releases/latest/download/${DOWNLOAD_URL}`;
+}
+document.querySelectorAll('.dl').forEach(a=>{a.href=url;a.setAttribute('download','')});
+</script></body></html>
