@@ -8,13 +8,13 @@
 body{background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif}
 a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outline:2px solid var(--acc2);outline-offset:3px}
 .w{max-width:1140px;margin:auto;padding:0 24px}
-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:20px;padding-bottom:20px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:36px;padding-bottom:20px}
 .logo{display:flex;gap:10px;align-items:center;font:700 22px 'Barlow Condensed',sans-serif;letter-spacing:.08em}.logo img{width:40px;height:40px}
 nav .links{display:flex;gap:28px;color:var(--mut)}
 .btn{display:inline-block;background:var(--acc);color:#fff;font-weight:600;padding:13px 24px;border-radius:6px}.btn:hover{filter:brightness(1.12)}
 h1,h2,h3{font-family:'Barlow Condensed',sans-serif;line-height:1;text-transform:uppercase}
 h1{font-size:clamp(52px,7vw,96px)}h2{font-size:clamp(38px,5vw,60px);margin-bottom:20px}h3{font-size:28px;margin-bottom:8px}
-.hero{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding-top:56px;padding-bottom:80px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding-top:80px;padding-bottom:80px}
 .hero img{width:100%;border:1px solid var(--line);border-radius:10px}
 p{color:var(--mut)}.hero p{margin:22px 0 30px;font-size:20px}small{display:block;color:var(--mut);margin-top:14px}
 .strip{border-block:1px solid var(--line);padding:16px;display:flex;flex-wrap:wrap;justify-content:center;gap:40px;font:700 20px 'Barlow Condensed',sans-serif;color:var(--mut)}
@@ -27,19 +27,20 @@ footer{margin-top:88px;border-top:1px solid var(--line);padding:24px;text-align:
 .btn{transition:box-shadow .2s,filter .2s}.btn:hover{box-shadow:0 0 28px #8b0aff99}
 nav .links a:hover,summary:hover{color:var(--acc2)}
 h1{font-style:italic;font-weight:700}
+.art{border:1px solid #3b2360;border-radius:10px;overflow:hidden;box-shadow:0 0 70px #8b0aff33}
+.hero .art img{display:block;border:0;border-radius:0;filter:hue-rotate(120deg) saturate(1.6)}
 .get{background:linear-gradient(110deg,var(--panel) 55%,#1d0b38)}
 summary::marker{color:var(--acc2)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style></head><body>
 <nav class="w"><a class="logo" href="#"><img src="icon.png?v=3" alt="">TWEAKFORGE</a>
 <div class="links"><a href="#download">Download</a><a href="#experience">How it works</a><a href="#questions">FAQs</a></div>
-nav .btn{position:relative; left:-40px; top:30px}
 <a class="btn" href="#download">Get TweakForge</a></nav>
 <header class="w hero"><div><h1>Make your next move your own.</h1>
 <p>Less time waiting. More time playing. Meet TweakForge, your next Windows desktop experience.</p>
 <a class="btn dl">Download for Windows</a> <a href="#experience" style="margin-left:18px">Explore TweakForge</a>
 <small>Version 2.4.1, Windows .exe installer, 90 MB</small></div>
-<img src="hero.jpg" alt="TweakForge artwork"></header>
+<div class="art"><img src="hero.jpg" alt="TweakForge artwork"></div></header>
 <div class="strip"><span>GAME-READY MINDSET</span><span>PC FIRST</span><span>LESS FRICTION</span><span>MORE POSSIBILITY</span></div>
 <section class="w" id="experience"><h2>Built for players. Ready for what’s next.</h2><p>Your next desktop experience. One straightforward download.</p>
 <div class="steps"><div><h3>Download</h3><p>Get the Windows installer directly from this website.</p></div>
